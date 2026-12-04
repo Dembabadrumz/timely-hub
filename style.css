@@ -1281,6 +1281,7 @@ img {
     color: #06221d;
     font-size: .75rem;
     font-weight: 800;
+    object-fit: cover;
 }
 
 .review-author strong,
